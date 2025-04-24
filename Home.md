@@ -19,6 +19,6 @@ DeveloperFolio is a web-based application built primarily using React.js for the
 
 | Name          | UP Number    | Issue     |
 |---------------|--------------|-----------|
-| Gonçalo Pinto | up 202108693 | Issue 1   |
-| Mário Branco  | up 202008219 | Issue 2   |
-| Csaba Bárdi   | up 202411518 | Issue 3   |
+| Gonçalo Pinto | up 202108693 | [Issue 1](https://github.com/GoncaloPinto03/CES-developerFolio/wiki/Issue-1)   |
+| Mário Branco  | up 202008219 | [Issue 2](https://github.com/GoncaloPinto03/CES-developerFolio/wiki/Issue-2)   |
+| Csaba Bárdi   | up 202411518 | [Issue 3](https://github.com/GoncaloPinto03/CES-developerFolio/wiki/Issue-3)   |
