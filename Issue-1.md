@@ -8,6 +8,18 @@ This feature is designed for the web application context of developerFolio. The 
 
 <img width="905" alt="Screenshot 2025-04-24 at 16 40 57" src="https://github.com/user-attachments/assets/eca86fab-e83e-4f03-b560-094532d381f0" />
 
+### Source Code Files
+The implementation of this feature involved modifications to existing files and the creation of new files:
+
+##### Files Modified:
+- fetch.js: Modified to fetch the GitHub contribution status.
+- Main.js: Modified to include the new contribution section in the web portfolio.
+
+##### Files Created:
+- Contributions.js: The React component responsible for rendering the GitHub contribution section.
+- Contributions.scss: The stylesheet for the Contributions.js component, containing its associated styles.
+
+
 ### Design of the Fix
 
 The design centers around a Contributions React component responsible for fetching, processing, and rendering the GitHub contribution data. This component manages its state using properties like contributions (to store the fetched data), error (to handle potential errors during data retrieval), and isDark (to adapt to the portfolio's theme, obtained from the StyleContext). The component's behavior is driven by methods such as useEffect (which fetches the contribution data upon mounting), getContributionCalendar() (which structures the fetched data for the heatmap), and getColorIntensity() (which determines the color intensity of each contribution square based on the contribution count). The fetched data itself is structured as a JSON object, containing properties like totalContributions, bestStreak, currentStreak, todaysContributions, and a nested contributions object that maps dates to contribution counts. Styling for the component is encapsulated in Contributions.scss, utilizing classes like contributions-container, stat-card, and contribution-graph to control the layout and appearance.
@@ -524,5 +536,5 @@ async function fetchGitHubContributions(username) {
 }
 ```
 
-### Submission of the Feature
+### Submit of the Fix
 A [pull request](https://github.com/saadpasta/developerFolio/pull/775) has been submitted to the [developerFolio GitHub repository](https://github.com/saadpasta/developerFolio) to address this issue. The pull request includes the new Contributions component and its integration into the portfolio's user interface. The pull request received feedback from a bot reviewer, and the requested changes were implemented. However, the pull request is currently awaiting further review and acceptance from the project maintainers.
