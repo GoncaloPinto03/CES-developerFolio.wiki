@@ -179,4 +179,4 @@ throw new Error(ERR.requestFailedMedium);
 
 ### Submission of the Fix
 
-This correction was implemented directly by addressing the identified line of code. The change ensures that developers encountering issues with Medium integration receive the appropriate error message, resulting quicker troubleshooting of environment variable configurations or potential API access problems. The issue was solved in this [pull request #773](https://github.com/saadpasta/developerFolio/pull/773)
+A [pull request](https://github.com/saadpasta/developerFolio/pull/773) has been submitted to the [developerFolio GitHub repository](https://github.com/saadpasta/developerFolio) to address this issue. The change ensures that developers encountering issues with Medium integration receive the appropriate error message, resulting quicker troubleshooting of environment variable configurations or potential API access problems. The pull request received feedback from a bot reviewer, and the requested changes were implemented. However, the pull request is currently awaiting further review and acceptance from the project maintainers.
