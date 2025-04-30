@@ -29,7 +29,7 @@ The fix is straightforward and involves correcting a single line of code. The ex
 
 The fix involved modifying a single line in `/home/runner/work/portfolio/portfolio/fetch.js`.
 
-##### Relevant `ERR` object which contains the constants
+##### Relevant `ERR` object which contains the constants:
 
 ```javascript
 const ERR = {
