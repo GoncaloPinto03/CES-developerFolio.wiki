@@ -179,4 +179,4 @@ throw new Error(ERR.requestFailedMedium);
 
 ### Submission of the Fix
 
-A [pull request #773](https://github.com/saadpasta/developerFolio/pull/773) has been submitted to the [developerFolio GitHub repository](https://github.com/saadpasta/developerFolio) to address this issue. The pull request received feedback from a bot reviewer, and the requested changes in `fetch.js` were implemented. However, the pull request is currently awaiting further review and acceptance from the project maintainers.
+A [pull request #773](https://github.com/saadpasta/developerFolio/pull/773) has been submitted to the [developerFolio GitHub repository](https://github.com/saadpasta/developerFolio) to address this issue. The pull request received feedback from a bot reviewer and a github user [gvatsal60](https://github.com/gvatsal60), and the requested changes in `fetch.js` were implemented. However, the pull request is currently awaiting further review and acceptance from the project maintainers.
