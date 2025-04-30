@@ -1,5 +1,3 @@
-#Issue 3
-
 ## Correct Medium Error Message Handling #708
 
 ### Issue
