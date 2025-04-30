@@ -163,22 +163,6 @@ The fix is straightforward and involves correcting a single line of code. The ex
 
 The fix involved modifying a single line in `/home/runner/work/portfolio/portfolio/fetch.js`.
 
-##### Relevant `ERR` object which contains the constants:
-
-```javascript
-const ERR = {
-  noUserName:
-    "Github Username was found to be undefined. Please set all relevant environment variables.",
-  requestFailed:
-    "The request to GitHub didn't succeed. Check if GitHub token in your .env file is correct.",
-  requestFailedMedium:
-    "The request to Medium didn't succeed. Check if Medium username in your .env file is correct."
-};
-```
-
-```javascript
-
-
 ##### Change in `fetch.js` (Line 111):
 
 **Before Fix:**
