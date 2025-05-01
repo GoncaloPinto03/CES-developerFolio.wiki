@@ -83,10 +83,96 @@ This small change ensures the mobile experience is smoother and more intuitive. 
 
 ---
 
-## Brand-Accurate Tech Icon Hover Colors (Issue [#766](https://github.com/saadpasta/developerFolio/issues/766))
+## ✅ Brand-Accurate Tech Icon Hover Colors (Issue [#766](https://github.com/saadpasta/developerFolio/issues/766))
 
-#### 🔎 Description  
+####  Description  
 The original hover effect applied a single blue tint to all tech stack icons, which didn't reflect the official branding of each technology. This generic styling reduced visual clarity and personality.
 
-#### 💡 Motivation  
+#### Motivation  
 - Reflect each technology’s brand identity  
+- Improve aesthetic consistency  
+- Create a more visually engaging interface
+
+---
+
+#### Source Code Changes  
+
+**Files Modified:**
+- `src/components/softwareSkills/SoftwareSkill.js`  
+- `src/components/softwareSkills/SoftwareSkill.scss`  
+- `src/portfolio.js`  
+
+---
+
+### `portfolio.js`
+
+Each tech stack entry was extended with a new field for the brand color:
+
+```js
+softwareSkills: [
+  {
+    skillName: "React",
+    fontAwesomeClassname: "fab fa-react",
+    styleColor: "#61dafb"
+  },
+  {
+    skillName: "JavaScript",
+    fontAwesomeClassname: "fab fa-js",
+    styleColor: "#f7df1e"
+  },
+  {
+    skillName: "Node.js",
+    fontAwesomeClassname: "fab fa-node",
+    styleColor: "#68a063"
+  }
+]
+```
+
+### `SoftwareSkill.js`
+
+Hover state was managed using useState, and inline styles were applied conditionally:
+
+```js
+const [hoveredIndex, setHoveredIndex] = useState(null);
+
+<i
+  className={skill.fontAwesomeClassname}
+  style={{
+    color: hoveredIndex === i ? skill.styleColor : undefined,
+    transition: "color 0.3s"
+  }}
+  onMouseEnter={() => setHoveredIndex(i)}
+  onMouseLeave={() => setHoveredIndex(null)}
+></i>
+```
+
+### `SoftwareSkill.scss`
+
+Removed the old hardcoded hover effect and kept the default styles clean:
+
+```js
+.software-skill-inline > i {
+  color: $subTitle;
+  transition: color 0.3s;
+}
+
+.software-skill-inline > p {
+  color: $subTitle;
+  font-size: 10px;
+  transition: color 0.3s;
+}
+```
+
+### ✅ Result  
+Each tech stack icon now shows its **official brand color on hover**, creating a more consistent, recognizable, and polished visual experience.  
+
+The solution is **fully dynamic** — no need for hardcoded CSS classes.  
+Adding a new technology only requires defining a `styleColor` in the `portfolio.js` file:
+
+```js
+{
+  skillName: "YourTech",
+  fontAwesomeClassname: "fab fa-yourtech",
+  styleColor: "#yourcolor"
+}
+```
