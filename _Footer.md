@@ -42,6 +42,38 @@ const handleThemeToggle = () => {
     }
   }
 };
+```
 
 This function was passed into the ToggleSwitch component:
 
+```js
+<ToggleSwitch onToggle={handleThemeToggle} />
+```
+
+### `ToggleSwitch.js``
+
+The component was updated to accept the onToggle prop and call it after toggling the theme:
+```js
+const ToggleSwitch = ({ onToggle }) => {
+  const { isDark, changeTheme } = useContext(StyleContext);
+  const [isChecked, setChecked] = useState(isDark);
+
+  const handleChange = () => {
+    changeTheme();
+    setChecked(!isChecked);
+
+    if (onToggle) {
+      onToggle();
+    }
+  };
+
+  return (
+    <label className="switch">
+      <input type="checkbox" checked={isChecked} onChange={handleChange} />
+      <span className="slider round">
+        <span className="emoji">{isChecked ? "🌜" : "☀️"}</span>
+      </span>
+    </label>
+  );
+};
+```
