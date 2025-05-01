@@ -77,3 +77,16 @@ const ToggleSwitch = ({ onToggle }) => {
   );
 };
 ```
+
+###  Result  
+This small change ensures the mobile experience is smoother and more intuitive. Theme switching no longer leaves the navbar open, creating a more polished feel during navigation.
+
+---
+
+## Brand-Accurate Tech Icon Hover Colors (Issue [#766](https://github.com/saadpasta/developerFolio/issues/766))
+
+#### 🔎 Description  
+The original hover effect applied a single blue tint to all tech stack icons, which didn't reflect the official branding of each technology. This generic styling reduced visual clarity and personality.
+
+#### 💡 Motivation  
+- Reflect each technology’s brand identity  
