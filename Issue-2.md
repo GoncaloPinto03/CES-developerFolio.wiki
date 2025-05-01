@@ -15,8 +15,14 @@ This contribution implements two minor but meaningful UX improvements to [develo
 ### Description  
 On mobile screens (≤770px), when a user toggles between dark and light modes, the navbar remains open — requiring an extra tap to close. This disrupts the flow of interaction, especially when users are exploring the site quickly.
 
-### Motivation  
-To streamline the mobile experience, the navbar should **automatically close** after the user toggles the theme. This aligns with expected mobile UI behavior and reduces unnecessary clicks.
+### Requirements  
+When the theme toggle button is clicked on mobile (≤770px), the navbar should close automatically if it’s open. This behavior should not affect desktop views.
+
+### Design of the Fix  
+- A function was created in `Header.js` to **detect screen size** and programmatically **uncheck the mobile menu toggle**.
+- This function was passed down to the `ToggleSwitch` component via props.
+- The `ToggleSwitch` component then **calls the handler** after toggling the theme, ensuring the menu closes when appropriate.
+
 
 ---
 
@@ -87,10 +93,22 @@ This small change ensures the mobile experience is smoother and more intuitive. 
 ####  Description  
 The original hover effect applied a single blue tint to all tech stack icons, which didn't reflect the official branding of each technology. This generic styling reduced visual clarity and personality.
 
-#### Motivation  
-- Reflect each technology’s brand identity  
-- Improve aesthetic consistency  
-- Create a more visually engaging interface
+### Requirements  
+When a user hovers over a tech stack icon, it should display the **official brand color** of that technology instead of a generic blue overlay.
+
+The behavior must:  
+- Work dynamically based on data  
+- Be easily extensible (i.e., new icons can be added without editing the CSS)  
+- Maintain smooth transition and readability  
+
+---
+
+### Design of the Fix  
+- Each tech entry in `portfolio.js` was extended with a `styleColor` property matching its brand color.  
+- In `SoftwareSkill.js`, `useState` tracks the hovered icon and applies the brand color via inline styles.  
+- The SCSS file was simplified to remove the hardcoded hover color.
+
+This ensures a **data-driven solution**, where each technology's visual identity is respected, and new additions require no extra styling.
 
 ---
 
