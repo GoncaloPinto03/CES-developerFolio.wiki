@@ -1,4 +1,4 @@
-# ✨ Minor UX Enhancements: Navbar Auto-Close on Toggle & Brand-Accurate Icon Hover  
+# UX Enhancements: Navbar Auto-Close on Toggle & Brand-Accurate Icon Hover  
 **Issues addressed:** [#765](https://github.com/saadpasta/developerFolio/issues/765), [#766](https://github.com/saadpasta/developerFolio/issues/766)  
 **Pull Request:** [#776](https://github.com/saadpasta/developerFolio/pull/776)
 
@@ -13,15 +13,15 @@ These improvements were submitted together in [PR #776](https://github.com/saadp
 
 ## ✅ Auto-Close Navbar on Theme Toggle (Issue [#765](https://github.com/saadpasta/developerFolio/issues/765))
 
-### 🔎 Description  
+### Description  
 On mobile screens (≤770px), when a user toggles between dark and light modes, the navbar remains open — requiring an extra tap to close. This disrupts the flow of interaction, especially when users are exploring the site quickly.
 
-### 💡 Motivation  
+### Motivation  
 To streamline the mobile experience, the navbar should **automatically close** after the user toggles the theme. This aligns with expected mobile UI behavior and reduces unnecessary clicks.
 
 ---
 
-### 🔧 Source Code Changes
+### Source Code Changes
 
 #### Files Modified:
 - `src/components/header/Header.js`
@@ -43,4 +43,5 @@ const handleThemeToggle = () => {
   }
 };
 
+This function was passed into the ToggleSwitch component:
 
