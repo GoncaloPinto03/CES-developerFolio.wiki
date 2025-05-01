@@ -1,17 +1,16 @@
 # UX Enhancements: Navbar Auto-Close on Toggle & Brand-Accurate Icon Hover  
-**Issues addressed:** [#765](https://github.com/saadpasta/developerFolio/issues/765), [#766](https://github.com/saadpasta/developerFolio/issues/766)  
-**Pull Request:** [#776](https://github.com/saadpasta/developerFolio/pull/776)
+**Issues addressed:**  
+- Navbar Auto-Close on Toggle: [#735](https://github.com/saadpasta/developerFolio/issues/735) → [PR #780](https://github.com/saadpasta/developerFolio/pull/780)  
+- Brand-Accurate Icon Hover Colors: [#741](https://github.com/saadpasta/developerFolio/issues/741) → [PR #776](https://github.com/saadpasta/developerFolio/pull/776)
 
 ---
 
 ## Overview  
-This contribution implements two minor but meaningful UX improvements to [developerFolio](https://github.com/saadpasta/developerFolio). The goal was to address [Issue #765](https://github.com/saadpasta/developerFolio/issues/765) by making the **navbar auto-close on mobile when toggling dark/light mode**, and [Issue #766](https://github.com/saadpasta/developerFolio/issues/766) by enhancing the **hover behavior of tech icons** to use their **original brand colors** instead of a generic blue overlay.
-
-These improvements were submitted together in [PR #776](https://github.com/saadpasta/developerFolio/pull/776), as they were relatively simple and low in scope, yet impactful from a UI perspective.
+This contribution implements two minor but meaningful UX improvements to [developerFolio](https://github.com/saadpasta/developerFolio). The goal was to address [Issue #735](https://github.com/saadpasta/developerFolio/issues/735) by making the **navbar auto-close on mobile when toggling dark/light mode**, and [Issue #741](https://github.com/saadpasta/developerFolio/issues/741) by enhancing the **hover behavior of tech icons** to use their **original brand colors** instead of a generic blue overlay.
 
 ---
 
-## ✅ Auto-Close Navbar on Theme Toggle (Issue [#765](https://github.com/saadpasta/developerFolio/issues/765))
+## ✅ Auto-Close Navbar on Theme Toggle (Issue [#735](https://github.com/saadpasta/developerFolio/issues/735))
 
 ### Description  
 On mobile screens (≤770px), when a user toggles between dark and light modes, the navbar remains open — requiring an extra tap to close. This disrupts the flow of interaction, especially when users are exploring the site quickly.
@@ -83,7 +82,7 @@ This small change ensures the mobile experience is smoother and more intuitive. 
 
 ---
 
-## ✅ Brand-Accurate Tech Icon Hover Colors (Issue [#766](https://github.com/saadpasta/developerFolio/issues/766))
+## ✅ Brand-Accurate Tech Icon Hover Colors (Issue [#741](https://github.com/saadpasta/developerFolio/issues/741))
 
 ####  Description  
 The original hover effect applied a single blue tint to all tech stack icons, which didn't reflect the official branding of each technology. This generic styling reduced visual clarity and personality.
@@ -163,7 +162,7 @@ Removed the old hardcoded hover effect and kept the default styles clean:
 }
 ```
 
-### ✅ Result  
+### Result  
 Each tech stack icon now shows its **official brand color on hover**, creating a more consistent, recognizable, and polished visual experience.  
 
 The solution is **fully dynamic** — no need for hardcoded CSS classes.  
