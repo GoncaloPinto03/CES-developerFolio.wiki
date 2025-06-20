@@ -17,8 +17,8 @@ This project is specifically good for individual software developers (including 
 ### What are the technologies involved?
 DeveloperFolio is a web-based application built primarily using React.js for the frontend interface. It utilizes SCSS for styling (which compiles to CSS). Node.js and npm are required for the development environment and package management. Git is used for version control. It integrates with external services using GraphQL (with apollo-boost) to fetch data from the GitHub API and potentially RSS for Medium blogs.
 
-| Name          | UP Number    | Issue     |
-|---------------|--------------|-----------|
-| Gonçalo Pinto | up 202108693 | [Issue 1](https://github.com/GoncaloPinto03/CES-developerFolio/wiki/Issue-1)   |
-| Mário Branco  | up 202008219 | [Issue 2](https://github.com/GoncaloPinto03/CES-developerFolio/wiki/Issue-2)   |
-| Csaba Bárdi   | up 202411518 | [Issue 3](https://github.com/GoncaloPinto03/CES-developerFolio/wiki/Issue-3)   |
+| Name          | UP Number    | Issue     | Contributions     |
+|---------------|--------------|-----------|-----------|
+| Gonçalo Pinto | up 202108693 | [Issue 1](https://github.com/GoncaloPinto03/CES-developerFolio/wiki/Issue-1)   | 33.3% |
+| Mário Branco  | up 202008219 | [Issue 2](https://github.com/GoncaloPinto03/CES-developerFolio/wiki/Issue-2)   | 33.3% |
+| Csaba Bárdi   | up 202411518 | [Issue 3](https://github.com/GoncaloPinto03/CES-developerFolio/wiki/Issue-3)   | 33.3% |
